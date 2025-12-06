@@ -1,0 +1,125 @@
+{
+  "expo": {
+    "name": "LocalToto",
+    "slug": "localtoto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff",
+      "dark": {
+        "backgroundColor": "#000000"
+      }
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.localtoto",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app uses your location to show nearby drivers and provide accurate ride information.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app uses your location to show nearby drivers and provide accurate ride information.",
+        "NSLocationAlwaysUsageDescription": "This app uses your location to show nearby drivers and provide accurate ride information.",
+        "UIBackgroundModes": ["location", "fetch"],
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": ["localtoto"]
+          }
+        ]
+      },
+      "config": {
+        "googleMapsApiKey": "AIzaSyB0k38cWEOuM4jQyRl9dWR_rYgymaAMTfU"
+      }
+    },
+    "android": {
+      "package": "com.yourcompany.localtoto",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "RECEIVE_BOOT_COMPLETED",
+        "WAKE_LOCK",
+        "com.google.android.gms.permission.ACTIVITY_RECOGNITION",
+        "android.permission.ACCESS_BACKGROUND_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyB0k38cWEOuM4jQyRl9dWR_rYgymaAMTfU"
+        }
+      },
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "localtoto"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location.",
+          "isIosBackgroundLocationEnabled": true,
+          "locationAlwaysPermission": "Allow $(PRODUCT_NAME) to use your location.",
+          "locationWhenInUsePermission": "Allow $(PRODUCT_NAME) to use your location."
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "your-project-id"
+      },
+      "EXPO_PUBLIC_OLA_MAPS_PROJECT_ID": "e94272a9-be46-4432-9e05-677b54ef959a",
+      "EXPO_PUBLIC_OLA_MAPS_API_KEY": "NFd4fqsovunOzAgt2Qg3XgiHStbPnZFmVWo0kwfe",
+      "EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyB0k38cWEOuM4jQyRl9dWR_rYgymaAMTfU"
+    },
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
